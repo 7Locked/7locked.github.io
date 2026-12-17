@@ -1,0 +1,104 @@
+𜲲𜲳 𜲶𜲷 𜲺𜲻 𜲦𜲧 𜳒𜳓 𜲤𜲥
+𜲴𜲵 𜲸𜲹 𜲼𜲽 𜲮𜲯 𜳔𜳕 𜸀𜸀
+
+go to the link provided, double click the ttf file when downloaded, then press install. then go back to this file in notepad, press edit, then fonts, and change the font to BabelStone Pseudographica.
+https://www.babelstone.co.uk/Fonts/Download/BabelStonePseudographica.ttf
+
+you can access every emoji from the official Unicode website:
+https://www.unicode.org/Public/18.0.0/charts/PDF/U1CC00.pdf
+this one also works (and they're different characters) though it's sometimes hard to copy
+https://www.unicode.org/Public/18.0.0/charts/PDF/U1FB00.pdf
+
+
+patterns:
+𜸋𜸀𜸀𜸌 -something
+
+𜸁𜸀𜸁𜸀𜸁𜸀
+𜸀𜸁𜸀𜸁𜸀𜸁
+𜸁𜸀𜸁𜸀𜸁𜸀 -cool pattern
+𜸀𜸁𜸀𜸁𜸀𜸁
+
+𜲊𜲊𜲊𜲊𜲊𜲋𜲋𜲋𜲋𜲋
+𜲊𜲊𜲊𜲊𜲊𜲋𜲋𜲋𜲋𜲋
+𜲊𜲊𜲊𜲊𜲊𜲋𜲋𜲋𜲋𜲋 -diagonal checkers
+𜲊𜲊𜲊𜲊𜲊𜲋𜲋𜲋𜲋𜲋
+
+𜰟𜰠𜰟𜰠𜰟𜰠𜰟𜰠
+𜰠𜰟𜰠𜰟𜰠𜰟𜰠𜰟
+𜰟𜰠𜰟𜰠𜰟𜰠𜰟𜰠 -i dont know what to call this
+𜰠𜰟𜰠𜰟𜰠𜰟𜰠𜰟
+
+
+animations:
+𜷰 𜷰 𜷰 𜷰
+𜷲 𜷱 𜷳 𜷴 -walking forward
+𜷦
+𜷧 -standing
+𜷨 𜷪
+𜷩 𜷫 -running right
+𜷬 𜷮
+𜷭 𜷯 -running left
+
+𜷶 𜷷 -robot (no bottom half?)
+
+𜷽 𜷾 𜷿 -explosion frames
+
+
+fill frames:
+𜱀𜱀𜱀𜱀
+𜱀𜱀𜱀𜱀 -horizontal
+
+𜱁𜱁𜱁𜱁
+𜱁𜱁𜱁𜱁 -vertical
+
+𜱂𜱂𜱂𜱂
+𜱂𜱂𜱂𜱂 -crosshatch
+
+𜱃𜱃𜱃𜱃
+𜱃𜱃𜱃𜱃 -diagonal crosshatch
+
+𜱅𜱅𜱅𜱅
+𜱅𜱅𜱅𜱅 -dense horizontal
+
+𜱄𜱄𜱄𜱄
+𜱄𜱄𜱄𜱄 -dense vertical
+
+𜱆𜱇𜱆𜱇
+𜱇𜱆𜱇𜱆 -speckled
+
+
+circles:
+𜰰𜰱𜰲𜰳
+𜰴    𜰷
+𜰸    𜰻
+𜰼𜰽𜰾𜰿 -big circle
+
+𜰵𜰶
+𜰹𜰺 -small circle
+
+𜸋𜸌 -wide circle
+
+
+icons i found interesting:
+𜱧 -gun
+𜱭 -pacman
+𜱍 -alien?
+𜱣 -nuke
+𜱯 -face
+𜸂 - explosion" at horizon
+
+
+chess:
+𜲺𜲻
+𜲼𜲽 -king
+𜲾𜲿
+𜳀𜳁 -queen
+𜳂𜳃
+𜳄𜳅 -rook
+𜳆𜳇
+𜳈𜳉 -bishop
+𜳊𜳋
+𜳌𜳍 -knight
+𜳎𜳏
+𜳐𜳑 -pawn
+
